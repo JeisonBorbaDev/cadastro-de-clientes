@@ -1,0 +1,6 @@
+# Dados locais dos clientes (podem conter informações pessoais)
+clientes.json
+
+# Arquivos gerados pelo Python
+__pycache__/
+*.py[cod]
